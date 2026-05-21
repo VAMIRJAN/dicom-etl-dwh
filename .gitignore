@@ -1,0 +1,34 @@
+# macOS
+.DS_Store
+
+# Python
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Local DICOM data and generated outputs
+data/
+*.dcm
+*.dicom
+
+# Logs and temporary files
+*.log
+tmp/
+temp/
+
+# IDE/editor settings
+.idea/
+.vscode/
+
